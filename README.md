@@ -30,7 +30,7 @@ Agenda/
 
 ### 1.Clonar el repositorio
 ```bash
-git clone https://github.com/TU-USUARIO/agenda-contactos.git
+git clone https://github.com/Juan-camilo-GM/Agenda.git
 cd agenda-contactos
 
 ### 2.Backend
